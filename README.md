@@ -71,7 +71,7 @@ cp .env.example .env
 Then update `.env` with your values:
 
 ```env
-GEMINI_API_KEY="AQ.Ab8RN6LoKuA2MAJ3hQi9WVToy-mxRNTETnEOu19w3JyPZM-l4A"
+GEMINI_API_KEY=" "
 APP_URL="https://carks-ai-study-notes-exam-answers.ai.studio/"
 ```
 
